@@ -1,0 +1,15 @@
+menu "Gated Key Press Options"
+
+config ZMK_BEHAVIOR_GATED_KEY_MAX_KEYS
+    int "Maximum number of gated key codes per instance"
+    default 8
+
+#Gated options
+endmenu
+
+DT_COMPAT_ZMK_BEHAVIOR_GATED_KEY := zmk,behavior-gated-key
+
+config ZMK_BEHAVIOR_GATED_KEY
+    bool
+    default $(dt_compat_enabled,$(DT_COMPAT_ZMK_BEHAVIOR_GATED_KEY))
+

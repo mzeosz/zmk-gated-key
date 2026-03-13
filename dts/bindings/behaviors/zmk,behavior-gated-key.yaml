@@ -1,0 +1,15 @@
+description: Gated Key Press behavior
+
+compatible: "zmk,behavior-gated-key"
+
+include: one_param.yaml
+
+
+properties:
+  action:
+    type: string
+    required: false
+    default: "press"
+    enum:
+      - "press"
+      - "gate"
